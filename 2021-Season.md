@@ -1,6 +1,7 @@
 Instead of in-person meetings, this season offers 'at home' challenges where we basically submit videos etc. online.
-https://firstfrc.blob.core.windows.net/frc2021/Manual/2021AtHomeChallengesManual.pdf
-https://www.firstinspires.org/robotics/frc/awards
+
+ * "At Home" details: https://firstfrc.blob.core.windows.net/frc2021/Manual/2021AtHomeChallengesManual.pdf
+ * Deadlines: https://www.firstinspires.org/robotics/frc/awards
 
 
 Judged Awards
