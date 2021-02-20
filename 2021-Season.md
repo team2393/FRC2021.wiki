@@ -38,9 +38,9 @@ Submit video for one or more of these.
  * Galactic Search: Pickup 3 balls from predetermined locations
  * Another drive layout only used for "Hyperdrive", not "AutoNav"
 
-In the "AutoNav" Challenge, the robot needs to complete these courses autonomously.
+In the "AutoNav" Challenge, the robot needs to complete the first 4 courses autonomously.
 
-In the "Hyperdrive Challenge", a human driver completes these courses plus another layout.
+In the "Hyperdrive Challenge", a human driver completes all these courses.
 
 There are further shooting challenges, for full details see https://firstfrc.blob.core.windows.net/frc2021/Manual/AtHomeManualSections/2021AtHomeChallengesManualSection02.pdf
 
