@@ -1,1 +1,4 @@
-Welcome to the FRC2021 wiki!
+Team 2393 FRC 2021
+------------------
+
+[[2021-Season]]
