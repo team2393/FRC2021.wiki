@@ -28,12 +28,14 @@ Skills Competition
 
 March 8: Submission portal opens
 
-Submit video for one or more of these:
+Submit video for one or more of these.
+
 
  * Barrel Racing: Drive around 3 markers
  * Slalom Racing: Drive around some line of markers
  * Bounce Path: Drive a back-and-forth path that touches 3 markers
  * Galactic Search: Pickup 3 balls from predetermined locations
+ * Another drive layout only used for "Hyperdrive", not "AutoNav"
 
 In the "AutoNav" Challenge, the robot needs to complete these courses autonomously.
 
