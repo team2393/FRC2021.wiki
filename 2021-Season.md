@@ -9,19 +9,9 @@ Judged Awards
 
 Feb 4:   Submission portal opens
 
-Feb. 14: Safety animation
-
-Feb. 18: Woody Flowers, Dean's List
-
 Feb. 25: Chairman's
 
-Must submit _something_ if you want to enter skills competition:
- * 2 contact emails
- * images of robot
- * optional: Flyer about the robot,
-             video of the robot
-
-March 4:   Submission portal closes
+March 4:   Submit images of robot, flyer, then submission portal closes
 
 
 Skills Competition
@@ -31,8 +21,7 @@ March 8: Submission portal opens
 
 Submit video for one or more of these.
 
-
- * Barrel Racing: Drive around 3 markers
+ * Barrel Racing: Drive around 3 markers, handled March 6
  * Slalom Racing: Drive around some line of markers
  * Bounce Path: Drive a back-and-forth path that touches 3 markers
  * Galactic Search: Pickup 3 balls from predetermined locations
