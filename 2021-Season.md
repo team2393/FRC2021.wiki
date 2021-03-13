@@ -22,7 +22,7 @@ March 8: Submission portal opens
 Submit video for one or more of these.
 
  * Barrel Racing: Drive around 3 markers, handled March 6
- * Slalom Racing: Drive around some line of markers
+ * Slalom Racing: Drive around some line of markers, handled March 13
  * Bounce Path: Drive a back-and-forth path that touches 3 markers
  * Galactic Search: Pickup 3 balls from predetermined locations
  * Another drive layout only used for "Hyperdrive", not "AutoNav"
