@@ -1,20 +1,15 @@
 Overall, it actually worked well
 --------------------------------
-Especially considering that we had left the motor in a setup meant for the at-home challenges, with camera in different mode etc.
+Especially considering that we had left the robot in a setup meant for the at-home challenges, with camera in different mode etc.
 All that was comparably easy to revert for a match setup.
 
 [[fair.PNG]]
 
 
-Crew Size
----------
-.. was absolute minimum of two.
-Operating the robot requires one person on joystick and one on button board.
-
-
 New Dual-Motor Ball Ejector
 ---------------------------
-.. had never been fully setup. It "worked", but the two motors need more electrical power than the original single motor setup.
+.. had never been fully configured and tested after the upgrade from single to dual motors.
+Turned out the two motors need more electrical power than the original single motor setup.
 Tried to work around that with a "low power" mode that conserves power via slower intake conveyors etc.
 
 
