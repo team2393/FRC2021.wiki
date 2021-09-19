@@ -3,6 +3,7 @@ Overall, it actually worked well
 Especially considering that we had left the motor in a setup meant for the at-home challenges, with camera in different mode etc.
 All that was comparably easy to revert for a match setup.
 
+[[images/fair.jpg]]
 
 
 Crew Size
