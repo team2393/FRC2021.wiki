@@ -6,6 +6,12 @@ Especially considering that we had left the motor in a setup meant for the at-ho
 All that was comparably easy to revert for a match setup.
 
 
+Crew Size
+---------
+
+.. was absolute minimum of two, since operating the robot requires one person on joystick and one on button board.
+
+
 New Dual-Motor Ball Ejector
 ---------------------------
 
