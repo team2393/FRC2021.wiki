@@ -6,6 +6,13 @@ Especially considering that we had left the motor in a setup meant for the at-ho
 All that was comparably easy to revert for a match setup.
 
 
+New Dual-Motor Ball Ejector
+---------------------------
+
+.. had never been fully setup. It "worked", but the two motors need more electrical power than the original single motor setup.
+Tried to work around that with a "low power" mode that conserves power via slower intake conveyors etc.
+
+
 Intake relied on manual setup
 -----------------------------
 
